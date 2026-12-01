@@ -1,5 +1,8 @@
 
 import Container from '@mui/material/Container'
+import FacebookOutlinedIcon from '@mui/icons-material/FacebookOutlined';
+import InstagramIcon from '@mui/icons-material/Instagram';
+import XIcon from '@mui/icons-material/X';
 
 const Footer = () => {
   return (
@@ -102,7 +105,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               className="text-blue-400 hover:text-blue-300"
             >
-              Facebook
+              <FacebookOutlinedIcon className="mr-1" />
             </a>
 
             <a
@@ -111,7 +114,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               className="text-blue-400 hover:text-blue-300"
             >
-              Twitter
+              <XIcon className="mr-1" />
             </a>
 
             <a
@@ -120,7 +123,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               className="text-blue-400 hover:text-blue-300"
             >
-              Instagram
+              <InstagramIcon className="mr-1" />  
             </a>
 
           </div>
