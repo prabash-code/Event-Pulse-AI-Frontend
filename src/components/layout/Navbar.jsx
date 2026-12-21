@@ -1,21 +1,23 @@
 
+import React from 'react';
+import { Link } from 'react-router-dom';
 const Navbar = () => {
 
 
   return (
     <nav className="bg-gray-800 p-4">
-      <div className="container mx-auto flex justify-between items-center">
-        <div className="text-white text-lg font-bold"><a href="/">EventPulseAI</a></div>
-        <div className="space-x-4">
-          <a href="/" className="text-gray-300 hover:text-white">Home</a>
-          <a href="/Concerts" className="text-gray-300 hover:text-white">Concerts</a>
-          <a href="/Sports" className="text-gray-300 hover:text-white">Sports</a>
-          <a href="/Arts" className="text-gray-300 hover:text-white">Arts & Culture</a>
-          <a href="/Festivals" className="text-gray-300 hover:text-white">Festivals</a>
+      <div className="container mx-auto flex  justify-between items-center">
+        <div className="text-white text-lg font-bold"><Link to="/">EventPulseAI</Link></div>
+        <div className="flex flex-row space-x-4">
+          <div className="text-gray-300 hover:text-white"><Link to="/">Home</Link></div>
+          <div className="text-gray-300 hover:text-white"><Link to="/Concerts">Concerts</Link></div>
+          <div className="text-gray-300 hover:text-white"><Link to="/Sports">Sports</Link></div>
+          <div className="text-gray-300 hover:text-white"><Link to="/Arts">Arts & Culture</Link></div>
+          <div className="text-gray-300 hover:text-white"><Link to="/Festivals">Festivals</Link></div>
         </div>
-        <div className="space-x-4">
-          <a href="/Login" className="text-gray-300 hover:text-white">Login</a>
-          <a href="/Register" className="text-gray-300 hover:text-white">Register</a>
+        <div className="flex flex-row space-x-4">
+          <div className="text-gray-300 hover:text-white"><Link to="/Login">Login</Link></div>
+          <div className="text-gray-300 hover:text-white"><Link to="/SignUp">Register</Link></div>
         </div>
       </div>
 

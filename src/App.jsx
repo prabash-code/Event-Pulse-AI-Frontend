@@ -8,6 +8,8 @@ import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
 import { Route, Routes } from 'react-router-dom'
 import EventPage from './pages/EventPage'
+import Login from './pages/Login'
+import SignUp from './pages/SignUp'
 
 function App() {
 
@@ -22,6 +24,8 @@ function App() {
         <Route path="/Arts" element={<Arts />} />
         <Route path="/Festivals" element={<Festivals />} />
         <Route path="/event-page" element={<EventPage />} />
+        <Route path="/Login" element={<Login />} />
+        <Route path="/SignUp" element={<SignUp />} />
       </Routes>
       <Footer />
     </>
