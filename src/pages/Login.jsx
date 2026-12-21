@@ -3,12 +3,13 @@ import Container from '@mui/material/Container';
 import { Link } from 'react-router-dom';
 import { useNavigate } from 'react-router-dom'; 
 
+
 const Login = () => {
   const navigate = useNavigate();
 
   return (
   
-              <div className="px-3 md:px-150 py-4">
+              <div className="px-3 md:px-100 py-4">
             <Container
                 maxWidth={false}
                 className="!max-w-none !p-0"
@@ -65,11 +66,9 @@ const Login = () => {
                         <div>
                             <button className="mt-10 rounded-md bg-blue-500
           px-6 py-3 text-lg font-semibold text-white
-          transition hover:bg-blue-600">
-                                Sign In
+          transition hover:bg-blue-600"><Link to="/UserDashboard">Sign In</Link>
                             </button>
                         </div>
-
                     </div>
 
                 </div>

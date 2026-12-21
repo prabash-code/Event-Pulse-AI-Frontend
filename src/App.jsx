@@ -10,6 +10,8 @@ import { Route, Routes } from 'react-router-dom'
 import EventPage from './pages/EventPage'
 import Login from './pages/Login'
 import SignUp from './pages/SignUp'
+import UserDashboard from './pages/UserDashboard'
+import AddTicket from './pages/AddTicket'
 
 function App() {
 
@@ -26,6 +28,9 @@ function App() {
         <Route path="/event-page" element={<EventPage />} />
         <Route path="/Login" element={<Login />} />
         <Route path="/SignUp" element={<SignUp />} />
+        <Route path="/UserDashboard" element={<UserDashboard />} />
+        <Route path="/AddTicket" element={<AddTicket />} />
+        
       </Routes>
       <Footer />
     </>

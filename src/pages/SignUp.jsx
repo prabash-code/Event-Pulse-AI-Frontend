@@ -4,7 +4,7 @@ import Container from '@mui/material/Container';
 
 const SignUp = () => {
     return (
-        <div className="px-3 md:px-150 py-4">
+        <div className="px-3 md:px-20 py-4">
             <Container
                 maxWidth={false}
                 className="!max-w-none !p-0"
