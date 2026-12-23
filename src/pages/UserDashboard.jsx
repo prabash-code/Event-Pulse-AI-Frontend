@@ -1,6 +1,12 @@
 import React from 'react';
 import Container from '@mui/material/Container';
 import { Link } from 'react-router-dom';
+import Box from '@mui/material/Box';
+import PeopleIcon from '@mui/icons-material/People';
+import CalendarMonthIcon from '@mui/icons-material/CalendarMonth';
+import ConfirmationNumberIcon from '@mui/icons-material/ConfirmationNumber';
+import AttachMoneyIcon from '@mui/icons-material/AttachMoney';
+
 
 const UserDashboard = () => {
     return (
@@ -14,8 +20,41 @@ const UserDashboard = () => {
                 to="/AddTicket"
                 className="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700"
             >
-               + Add New Ticket
+                + Add New Ticket
             </Link>
+
+            <Link
+                to="/AdminDashboard"
+                className="rounded-lg bg-green-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-green-700 ml-4"
+            >
+                Admin Dashboard
+            </Link>
+
+            {/* Main Tabs */}
+            <div className='flex flex-row gap-10 width-full justify-center mt-10 '>
+
+                <Box sx={{ width: 240, height: 100, bgcolor: 'white', border: '1px solid #ccc', borderRadius: '10px', p: "2", m: 2,boxShadow: 3 }}>
+                    <PeopleIcon sx={{ fontSize: 25, color: 'white', bgcolor: 'AccentColor' ,borderRadius: '15%',margin:0.5 }} />
+                    <p className='text-black font-bold '>Total Bookings</p>
+                </Box>
+
+                <Box sx={{ width: 240, height: 100, bgcolor: 'white', border: '1px solid #ccc', borderRadius: '10px', p: "2", m: 2,boxShadow: 3 }}>
+                    <CalendarMonthIcon sx={{ fontSize: 25, color: 'white', bgcolor: 'AccentColor' ,borderRadius: '15%',margin:0.5 }} />
+                    <p className='text-black  font-bold  '>Publish Events</p>
+                </Box>
+
+                <Box sx={{ width: 240, height: 100, bgcolor: 'white', border: '1px solid #ccc', borderRadius: '10px', p: "2", m: 2,boxShadow: 3 }}>
+                    <ConfirmationNumberIcon sx={{ fontSize: 25, color: 'white', bgcolor: 'AccentColor' ,borderRadius: '15%',margin:0.5 }} />
+                    <p className='text-black font-bold'>Tickets Sold</p>
+                </Box>
+
+
+
+                <Box sx={{ width: 240, height: 100, bgcolor: 'white', border: '1px solid #ccc', borderRadius: '10px', p: "2", m: 2,boxShadow: 3 }}>
+                    <AttachMoneyIcon sx={{ fontSize: 25, color: 'white', bgcolor: 'AccentColor' ,borderRadius: '15%',margin:0.5 }} />
+                    <p className='text-black font-bold '>Revenue</p>
+                </Box>
+            </div>
 
             {/* Main Container */}
             <Container

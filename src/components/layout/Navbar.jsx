@@ -1,6 +1,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { Avatar } from '@mui/material';
 const Navbar = () => {
 
 
@@ -18,6 +19,7 @@ const Navbar = () => {
         <div className="flex flex-row space-x-4">
           <div className="text-gray-300 hover:text-white"><Link to="/Login">Login</Link></div>
           <div className="text-gray-300 hover:text-white"><Link to="/SignUp">Register</Link></div>
+          <Avatar alt="Remy Sharp" src="/static/images/avatar/1.jpg" />
         </div>
       </div>
 
